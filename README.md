@@ -9,7 +9,7 @@ By combining intelligent WhatsApp booking, online appointment scheduling, patien
 **Less administrative work. Smarter communication. Better patient experiences.**
 
 <p align="center">
-  <img src="./mawedtech-Laptop.png" alt="MawedTech Clinic Management Dashboard" width="100%">
+  <img src="./Laptop.png" alt="MawedTech Dashboard" width="100%">
 </p>
 
 
