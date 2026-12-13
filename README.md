@@ -10,7 +10,7 @@ By combining intelligent WhatsApp booking, online appointment scheduling, patien
 
 ---
 
-## 🚀 What is MawedTech?
+##  What is MawedTech?
 
 MawedTech is designed for clinics, doctors, and medical centers that want to simplify their operations and provide patients with a smoother booking experience.
 
@@ -22,9 +22,9 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🤖 AI-Powered WhatsApp Assistant
+###  AI-Powered WhatsApp Assistant
 - Conversational booking in Egyptian Arabic.
 - Understands natural date and time expressions.
 - Helps patients select doctors and available appointments.
@@ -33,7 +33,7 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 - Answers clinic-related questions using actual clinic data.
 - Prevents invented doctors, prices, and unavailable appointments.
 
-### 📅 Smart Appointment Management
+###  Smart Appointment Management
 - Real-time appointment availability.
 - Automatic conflict prevention.
 - Doctor-specific working schedules.
@@ -43,7 +43,7 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 - Daily appointment summaries.
 - Automatic archiving of completed appointment records.
 
-### 🌐 Public Online Booking
+###  Public Online Booking
 - Dedicated booking page for every clinic.
 - Public booking links.
 - Doctor and specialty selection.
@@ -51,7 +51,7 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 - Booking management using a unique management code.
 - Appointment lookup, cancellation, and rescheduling.
 
-### 👨‍⚕️ Doctor & Clinic Management
+###  Doctor & Clinic Management
 - Multiple doctors per clinic.
 - Doctor specialties and consultation fees.
 - Custom working schedules.
@@ -59,7 +59,7 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 - Clinic profile and contact information.
 - Clinic-specific timezone settings.
 
-### 🧑‍⚕️ Patient Management & Digital Medical Records
+###  Patient Management & Digital Medical Records
 - Centralized patient profiles.
 - Duplicate patient prevention within each clinic.
 - Medical history and chronic conditions.
@@ -69,32 +69,32 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 - Medical attachments and documents.
 - Patient-to-doctor relationships.
 
-### 💊 Digital Prescriptions
+###  Digital Prescriptions
 - Structured prescription entries.
 - Medication name, dosage, and duration.
 - Prescription history linked to patient visits.
 
-### 💬 Website AI Assistant
+###  Website AI Assistant
 - WhatsApp-inspired chat experience.
 - Arabic voice input.
 - Interactive booking and appointment management inside conversations.
 - AI-powered text conversations.
 
-### 🔔 WhatsApp Notifications
+###  WhatsApp Notifications
 - Appointment reminders.
 - Confirmation and cancellation messages.
 - Customizable message templates.
 - Message delivery status tracking.
 - Conversation history.
 
-### 💳 Subscription & Billing Management
+###  Subscription & Billing Management
 - Monthly and annual subscription plans.
 - Clinic subscription limits.
 - Manual payment verification.
 - InstaPay and Vodafone Cash payment methods.
 - Subscription activation and management.
 
-### 🛡️ Platform Administration
+###  Platform Administration
 - Centralized clinic and user management.
 - Subscription and payment verification.
 - User role management.
@@ -104,7 +104,7 @@ Every confirmed booking is connected to the clinic dashboard, with availability 
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 MawedTech is built as a multi-tenant SaaS application, designed to support multiple clinics while keeping their data isolated.
 
@@ -123,7 +123,7 @@ Authorization is enforced at the backend API level, not just through frontend vi
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -141,7 +141,7 @@ Authorization is enforced at the backend API level, not just through frontend vi
 
 ---
 
-## 🔐 Security & Multi-Tenancy
+##  Security & Multi-Tenancy
 
 Security and data isolation are core parts of the platform architecture.
 
@@ -159,7 +159,7 @@ Security and data isolation are core parts of the platform architecture.
 
 ---
 
-## 📊 Platform Overview
+##  Platform Overview
 
 | Component | Current Implementation |
 |---|---|
@@ -179,7 +179,7 @@ Security and data isolation are core parts of the platform architecture.
 
 ---
 
-## 💡 What Makes MawedTech Different?
+##  What Makes MawedTech Different?
 
 **1. Arabic-First Experience**
 
@@ -203,7 +203,7 @@ A centralized platform designed to serve multiple independent clinics with separ
 
 ---
 
-## 🗺️ Development Roadmap
+##  Development Roadmap
 
 MawedTech is continuously evolving.
 
@@ -219,9 +219,9 @@ Planned improvements include:
 
 ---
 
-## 📌 Project Status
+##  Project Status
 
-🚧 **Active Development — MVP Stage**
+ **Active Development — MVP Stage**
 
 The core clinic management, appointment booking, patient records, subscription workflows, and platform administration are implemented.
 
@@ -231,7 +231,7 @@ MawedTech is being continuously improved with a focus on security, reliability, 
 
 ---
 
-## 🎯 Our Vision
+##  Our Vision
 
 We believe managing a clinic should be easier for doctors, receptionists, and patients.
 
