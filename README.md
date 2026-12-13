@@ -1,66 +1,248 @@
-# 🩺 Mawedtech | موعدتك
+# 🩺 MawedTech | موعدتك
 
-### AI-Powered Clinic Management & WhatsApp Booking Platform
+### Smart Clinic Management & AI-Powered Booking Platform
 
-**Maw3edtech** is an intelligent SaaS platform designed to simplify clinic management, automate patient communication, and make appointment booking easier through WhatsApp.
+**MawedTech** is an Arabic-first, AI-powered SaaS platform built to transform how clinics manage appointments, communicate with patients, and organize their daily operations.
 
-Our goal is to help doctors and clinics focus on patient care while Maw3edtech takes care of appointments, patient management, and daily administrative tasks.
+By combining intelligent WhatsApp booking, online appointment scheduling, patient management, and digital medical records, MawedTech brings the entire clinic workflow together in one centralized platform.
+
+**Less administrative work. Smarter communication. Better patient experiences.**
 
 ---
 
-### 🚀 What is Maw3edtech?
+## 🚀 What is MawedTech?
 
-Maw3edtech connects clinics, doctors, and patients through one centralized platform.
+MawedTech is designed for clinics, doctors, and medical centers that want to simplify their operations and provide patients with a smoother booking experience.
 
-Patients can interact with an AI-powered WhatsApp assistant to request appointments in Egyptian Arabic, while clinics manage their appointments and daily operations through an organized dashboard.
+Clinics can subscribe to the platform, add their doctors and working schedules, and share a dedicated booking link or connect their WhatsApp number.
 
-### ✨ Key Features
+Patients can then book appointments independently through a public booking page or an AI-powered WhatsApp assistant that understands Egyptian Arabic.
 
-- 🤖 **AI WhatsApp Assistant** – Automated patient conversations and appointment booking.
-- 📅 **Smart Appointment Management** – Organize, track, and manage clinic appointments.
-- 👨‍⚕️ **Doctor Management** – Manage doctors and their availability.
-- 🧑‍🤝‍🧑 **Patient Management** – Keep patient information organized.
-- 📲 **WhatsApp Integration** – Simplify communication between clinics and patients.
-- 💊 **Digital Prescriptions** – Manage visit prescriptions.
-- 📊 **Centralized Dashboard** – Monitor clinic operations in one place.
-- ☁️ **Multi-Tenant SaaS Architecture** – Designed to support multiple clinics independently.
-- 💳 **Subscription Management** – Support subscription-based clinic accounts.
+Every confirmed booking is connected to the clinic dashboard, with availability validation and an automatically assigned queue number.
 
-### 🛠️ Technology Stack
+---
+
+## ✨ Key Features
+
+### 🤖 AI-Powered WhatsApp Assistant
+- Conversational booking in Egyptian Arabic.
+- Understands natural date and time expressions.
+- Helps patients select doctors and available appointments.
+- Creates real appointments directly in the clinic system.
+- Generates appointment queue numbers and management codes.
+- Answers clinic-related questions using actual clinic data.
+- Prevents invented doctors, prices, and unavailable appointments.
+
+### 📅 Smart Appointment Management
+- Real-time appointment availability.
+- Automatic conflict prevention.
+- Doctor-specific working schedules.
+- Appointment status tracking.
+- Automatic queue number assignment.
+- Rescheduling and cancellation.
+- Daily appointment summaries.
+- Automatic archiving of completed appointment records.
+
+### 🌐 Public Online Booking
+- Dedicated booking page for every clinic.
+- Public booking links.
+- Doctor and specialty selection.
+- Available dates and time slots.
+- Booking management using a unique management code.
+- Appointment lookup, cancellation, and rescheduling.
+
+### 👨‍⚕️ Doctor & Clinic Management
+- Multiple doctors per clinic.
+- Doctor specialties and consultation fees.
+- Custom working schedules.
+- Appointment duration configuration.
+- Clinic profile and contact information.
+- Clinic-specific timezone settings.
+
+### 🧑‍⚕️ Patient Management & Digital Medical Records
+- Centralized patient profiles.
+- Duplicate patient prevention within each clinic.
+- Medical history and chronic conditions.
+- Allergies and current medications.
+- Previous visits and diagnoses.
+- Digital prescriptions.
+- Medical attachments and documents.
+- Patient-to-doctor relationships.
+
+### 💊 Digital Prescriptions
+- Structured prescription entries.
+- Medication name, dosage, and duration.
+- Prescription history linked to patient visits.
+
+### 💬 Website AI Assistant
+- WhatsApp-inspired chat experience.
+- Arabic voice input.
+- Interactive booking and appointment management inside conversations.
+- AI-powered text conversations.
+
+### 🔔 WhatsApp Notifications
+- Appointment reminders.
+- Confirmation and cancellation messages.
+- Customizable message templates.
+- Message delivery status tracking.
+- Conversation history.
+
+### 💳 Subscription & Billing Management
+- Monthly and annual subscription plans.
+- Clinic subscription limits.
+- Manual payment verification.
+- InstaPay and Vodafone Cash payment methods.
+- Subscription activation and management.
+
+### 🛡️ Platform Administration
+- Centralized clinic and user management.
+- Subscription and payment verification.
+- User role management.
+- Platform statistics.
+- CSV user export.
+- Account activation and suspension.
+
+---
+
+## 🏗️ System Architecture
+
+MawedTech is built as a multi-tenant SaaS application, designed to support multiple clinics while keeping their data isolated.
+
+Each clinic operates within its own data scope, users, doctors, patients, appointments, and subscription.
+
+### User Roles
+
+| Role | Responsibilities |
+|---|---|
+| `PLATFORM_ADMIN` | Platform administration, subscriptions, payments, and users |
+| `CLINIC_ADMIN` | Full clinic management and medical record administration |
+| `RECEPTIONIST` | Appointment management and patient record access |
+| `PATIENT` | Public appointment booking and booking management |
+
+Authorization is enforced at the backend API level, not just through frontend visibility.
+
+---
+
+## 🛠️ Technology Stack
 
 | Layer | Technologies |
 |---|---|
-| Frontend | React |
-| Backend | Java, Spring Boot |
-| Database | PostgreSQL |
-| Integrations | WhatsApp Cloud API, Resend |
-| Deployment | Docker |
-| Version Control | Git & GitHub |
-
-### 🎯 Our Vision
-
-We believe clinic management should be simple, accessible, and intelligent.
-
-Maw3edtech aims to transform the way clinics communicate with patients and manage their daily operations through automation and AI-powered solutions.
-
----
-
-### 📌 Project Status
-
-🚧 **Currently in Active Development**
-
-We are continuously improving Maw3edtech, adding new features, refining the user experience, and preparing the platform for deployment.
+| Frontend | React, Vite, TypeScript |
+| UI & Styling | Tailwind CSS, Framer Motion |
+| Backend | Java 21, Spring Boot 3.5 |
+| Database | PostgreSQL, H2 |
+| Database Migrations | Flyway |
+| Security | Spring Security, JWT, BCrypt |
+| AI Integration | Agnes AI, OpenAI Whisper |
+| WhatsApp | Meta WhatsApp Cloud API |
+| Email | Resend |
+| Deployment | Docker, Docker Compose, Nginx |
+| Web Security | HMAC Webhook Signature Verification |
 
 ---
 
-### 🔗 Connect With Maw3edtech
+## 🔐 Security & Multi-Tenancy
 
-- **GitHub Repository:** [Maw3edtech](https://github.com/Mohamedasker1/saas-project90416)
+Security and data isolation are core parts of the platform architecture.
+
+- JWT-based authentication.
+- BCrypt password hashing.
+- Token revocation and logout invalidation.
+- Role-based access control.
+- Backend authorization using Spring Security.
+- Strict clinic-level data isolation.
+- Database-level tenant relationship constraints.
+- Login rate limiting.
+- Environment-based secret management.
+- Secure WhatsApp webhook signature verification.
+- File type and size validation.
 
 ---
+
+## 📊 Platform Overview
+
+| Component | Current Implementation |
+|---|---|
+| Clinic Management | Implemented |
+| Doctor & Schedule Management | Implemented |
+| Appointment Booking | Implemented |
+| Queue Number Management | Implemented |
+| Patient Management | Implemented |
+| Digital Medical Records | Implemented |
+| Public Booking Pages | Implemented |
+| AI Website Chat | Implemented |
+| WhatsApp Integration | Requires Meta configuration |
+| Subscription Management | Implemented |
+| Manual Payment Verification | Implemented |
+| Platform Administration | Implemented |
+| Docker Deployment | Configured |
+
+---
+
+## 💡 What Makes MawedTech Different?
+
+**1. Arabic-First Experience**
+
+Built around the needs of Egyptian clinics and patients, with native Arabic RTL interfaces and conversational Egyptian Arabic support.
+
+**2. Real WhatsApp Booking**
+
+Not just automated replies. The assistant can complete real appointment booking workflows and save them directly into the clinic system.
+
+**3. Smart Queue Management**
+
+Every appointment receives a doctor-specific daily queue number, helping clinics organize patient visits.
+
+**4. Complete Clinic Workflow**
+
+From patient booking and appointment management to medical records, visits, prescriptions, and follow-up reminders.
+
+**5. Multi-Tenant SaaS Architecture**
+
+A centralized platform designed to serve multiple independent clinics with separate data and permissions.
+
+---
+
+## 🗺️ Development Roadmap
+
+MawedTech is continuously evolving.
+
+Planned improvements include:
+
+- Automated online subscription payments.
+- Advanced clinic analytics and reporting.
+- Dedicated staff invitation and management.
+- Clinic holiday management interface.
+- Multi-branch medical center support.
+- Expanded clinic customization.
+- Enhanced production monitoring and reliability.
+
+---
+
+## 📌 Project Status
+
+🚧 **Active Development — MVP Stage**
+
+The core clinic management, appointment booking, patient records, subscription workflows, and platform administration are implemented.
+
+Some integrations and production capabilities require external provider configuration and further development.
+
+MawedTech is being continuously improved with a focus on security, reliability, scalability, and user experience.
+
+---
+
+## 🎯 Our Vision
+
+We believe managing a clinic should be easier for doctors, receptionists, and patients.
+
+Our vision is to make intelligent clinic management accessible by connecting AI, automation, and everyday healthcare operations in one simple platform.
+
+**MawedTech — Your Clinic, Smarter.**
+
+<br/>
 
 <p align="center">
-  <b>Made with ❤️ to make clinic management smarter.</b>
+  Made with ❤️ in Egypt 🇪🇬
   <br/>
-  <b>Maw3edtech | موعدتك</b>
+  <b>موعدتك | MawedTech</b>
 </p>
