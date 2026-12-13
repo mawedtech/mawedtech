@@ -7,7 +7,10 @@
 By combining intelligent WhatsApp booking, online appointment scheduling, patient management, and digital medical records, MawedTech brings the entire clinic workflow together in one centralized platform.
 
 **Less administrative work. Smarter communication. Better patient experiences.**
-![Uploading Designer (1).png…]()
+
+<p align="center">
+  <img src="./mawedtech-Laptop.png" alt="MawedTech Clinic Management Dashboard" width="100%">
+</p>
 
 
 ---
